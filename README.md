@@ -1,8 +1,17 @@
 # 🍅 Tomato Live — Real-Time Food Delivery Platform
 
-\<p align="center">   \<strong>A Full-Stack Food Delivery & Real-Time Rider Dispatch System\</strong>   \<br/>   Built with React, Node.js, Express, PostgreSQL, Redis, and BullMQ. \</p>
+<p align="center">
+  <strong>A Full-Stack Food Delivery &amp; Real-Time Rider Dispatch System</strong><br />
+  Built with React, Node.js, Express, PostgreSQL, Redis, and BullMQ.
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)" alt="React"/>   \<img src="[https://img.shields.io/badge/TypeScript-Enabled-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-Enabled-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)" alt="TypeScript"/>   \<img src="[https://img.shields.io/badge/Node.js-20+-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-20+-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)" alt="Node.js"/>   \<img src="[https://img.shields.io/badge/PostgreSQL-16-4169E1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-16-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)" alt="PostgreSQL"/>   \<img src="[https://img.shields.io/badge/Redis-7-DC382D?style=for-the-badge&logo=redis&logoColor=white](https://img.shields.io/badge/Redis-7-DC382D?style=for-the-badge\&logo=redis\&logoColor=white)" alt="Redis"/> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&amp;logo=react&amp;logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-Enabled-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Node.js-20+-339933?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/PostgreSQL-16-4169E1?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Redis-7-DC382D?style=for-the-badge&amp;logo=redis&amp;logoColor=white" alt="Redis" />
+</p>
 
 ---
 
@@ -273,9 +282,9 @@ Make sure you have installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/CodeLeoX16/TOMATO.git
+git clone https://github.com/CodeLeoX16/Tomato-Live.git
 
-cd TOMATO
+cd Tomato-Live
 ```
 
 ### 2. Start PostgreSQL and Redis
@@ -560,7 +569,14 @@ Tomato Live is designed to demonstrate practical software engineering skills:
 
 B.Tech CSE | Software Development | Full-Stack Engineering
 
-\<p align="left">   \<a href="[https://github.com/CodeLeoX16](https://github.com/CodeLeoX16)">     \<img src="[https://img.shields.io/badge/GitHub-CodeLeoX16-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-CodeLeoX16-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://www.linkedin.com/in/somnath-bhunia-3b300b328/](https://www.linkedin.com/in/somnath-bhunia-3b300b328/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />   \</a> \</p>
+<p align="left">
+  <a href="https://github.com/CodeLeoX16">
+    <img src="https://img.shields.io/badge/GitHub-CodeLeoX16-181717?style=for-the-badge&amp;logo=github" alt="GitHub: CodeLeoX16" />
+  </a>
+  <a href="https://www.linkedin.com/in/somnath-bhunia-3b300b328/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin" alt="Connect on LinkedIn" />
+  </a>
+</p>
 
 ---
 
@@ -572,10 +588,8 @@ Add an appropriate `LICENSE` file before distributing this project as open-sourc
 
 ---
 
-\<p align="center">
-&#x20; \<strong>🍅 Tomato Live\</strong>
-&#x20; \<br/>
-&#x20; \<i>From Order Placement to Real-Time Delivery.\</i>
-&#x20; \<br/>\<br/>
-&#x20; Built with ❤️ using React, Node.js, PostgreSQL, and Redis.
-\</p>
+<p align="center">
+  <strong>🍅 Tomato Live</strong><br />
+  <i>From Order Placement to Real-Time Delivery.</i><br /><br />
+  Built with ❤️ using React, Node.js, PostgreSQL, and Redis.
+</p>
