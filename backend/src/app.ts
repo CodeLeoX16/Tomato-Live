@@ -16,11 +16,34 @@ import { riderRouter } from "./modules/riders/rider.routes";
 import { trackingRouter } from "./modules/tracking/tracking.routes";
 import { supportRouter } from "./modules/support/support.routes";
 
+function parseAllowedOrigins(): string[] {
+  const raw = process.env.CORS_ORIGIN || process.env.FRONTEND_URL || "";
+  return raw
+    .split(",")
+    .map((origin) => origin.trim())
+    .filter(Boolean);
+}
+
 export function createApp() {
   const app = express();
+  const allowedOrigins = parseAllowedOrigins();
 
   app.use(helmet());
-  app.use(cors());
+  app.use(
+    cors({
+      origin: (origin, callback) => {
+        // Allow server-to-server, curl, health checks, or when no allowlist is configured
+        if (!origin || allowedOrigins.length === 0) {
+          return callback(null, true);
+        }
+        if (allowedOrigins.includes(origin)) {
+          return callback(null, true);
+        }
+        return callback(new AppError(403, "CORS_FORBIDDEN", `Origin ${origin} is not allowed`));
+      },
+      credentials: true,
+    })
+  );
   app.use(pinoHttp({ logger }));
 
   // Mount raw-body webhook route BEFORE express.json()
@@ -30,6 +53,16 @@ export function createApp() {
 
   // Bonus: Redis sliding-window rate limiting on API routes
   app.use("/api", rateLimit({ windowSeconds: 60, max: 600, keyPrefix: "api" }));
+
+  app.get("/", (_req, res) => {
+    res.status(200).json({
+      service: "tomato-live-backend",
+      status: "ok",
+      health: "/health",
+      docs: "/docs",
+      openapi: "/openapi.json",
+    });
+  });
 
   app.get("/health", (_req, res) => {
     res.status(200).json({ status: "ok", service: "tomato-live-backend" });
